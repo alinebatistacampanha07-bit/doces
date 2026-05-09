@@ -1,0 +1,131 @@
+<!DOCTYPE html> 
+<!-- Informa ao navegador que este documento usa HTML5 --> 
+<html lang="pt-BR"> 
+<!-- Elemento raiz da página; envolve todo o conteúdo HTML --> 
+ 
+<head> 
+    <!-- Contém metadados, título da página e configurações que não aparecem diretamente no 
+conteúdo --> 
+ 
+    <meta charset="UTF-8" /> 
+    <!-- Define a codificação de caracteres como UTF-8 para suportar acentos e caracteres 
+especiais --> 
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <!-- Faz a página se adaptar corretamente a telas menores, como celulares --> 
+ 
+    <meta name="description" content="Landing page simples em HTML com tags semânticas 
+modernas." /> 
+    <!-- Fornece uma descrição da página para mecanismos de busca e compartilhamentos --> 
+ 
+    <title>LOJA DE DOCES</title> 
+    <!-- Define o título que aparece na aba do navegador --> 
+ 
+    <link rel="stylesheet" href="style.css"> 
+ 
+</head> 
+ 
+<body> 
+    <!-- Tag <body>: contém todo o conteúdo visível da página --> 
+
+
+
+    <header> 
+        <!-- Tag <header>: representa o cabeçalho da página ou de uma seção --> 
+ 
+        <div class="container"> 
+            <!-- Tag <div>: usada para agrupar elementos e facilitar organização/estilização --> 
+ 
+            <nav> 
+                <!-- Tag <nav>: usada para agrupar links de navegação principais --> 
+ 
+                <h2>Produtos da melhor qualidade</h2> 
+                <!-- Tag <h2>: título de nível 2, usado para subtítulos ou títulos secundários --> 
+ 
+                <ul> 
+                    <!-- Tag <ul>: cria uma lista não ordenada --> 
+ 
+                    <li><a href="#Produtos">Produtos</a></li> 
+                    <!-- Tag <li>: item de uma lista --> 
+                    <!-- Tag <a>: cria um link clicável --> 
+ 
+                    <li><a href="#Modo de preparo">Modo de preparo</a></li> 
+                    <li><a href="#Nossa história">Nossa história</a></li> 
+                </ul> 
+            </nav> 
+        </div> 
+    </header> 
+ 
+    <main> 
+        <!-- Tag <main>: representa o conteúdo principal da página --> 
+ 
+        <section class="hero" id="Produtos"> 
+            <!-- Tag <section>: agrupa um bloco temático de conteúdo --> 
+ 
+            <div class="container"> 
+                <h1>LOJA DE DOCES</h1> 
+                <!-- Tag <h1>: título principal da página, importante para estrutura e SEO --> 
+ 
+                <p> 
+                    Seja bem vindo(a) ao nosso site, aqui você verá todos os nossos produtos 
+                    e a forma como o preparamos com muito amor e carinho. 
+                </p> 
+                <!-- Tag <p>: representa um parágrafo de texto --> 
+ 
+                <a href="#Modo de preparo" class="btn">Ver nosso Modo de preparo</a> 
+            </div> 
+        </section> 
+ 
+        <section class="features" id="Modo de preparo"> 
+            <div class="container"> 
+                <h2 style="text-align: center; margin-bottom: 24px;">Principais vantagens</h2> 
+ 
+                <div class="grid"> 
+                    <article> 
+                        <!-- Tag <article>: representa um bloco de conteúdo independente --> 
+ 
+                        <h3>Produtos</h3> 
+                        <!-- Tag <h3>: título de nível 3, usado para subtítulos menores --> 
+ 
+                        <p>Aqui temos o nosso cardapio.</p> 
+                    </article> 
+ 
+                    <article> 
+                        <h3>Modo de preparo</h3> 
+                        <p>Confira agora como preparamos nossos produtos com o maior cuidado para você.</p> 
+                    </article> 
+ 
+                    <article> 
+                        <h3>Nossa História</h3> 
+                        <p>Confira como a empresa surgiu.</p> 
+                    </article> 
+                </div> 
+            </div> 
+        </section> 
+ 
+        <section class="instagram-link" id="instagram"> 
+            <div class="container"> 
+                <h2>Clique na imagem para entrar no nosso Instagram</h2> 
+ 
+                <a href="" target="_blank" rel="noopener noreferrer"> 
+                    <!-- target="_blank": abre o link em nova aba --> 
+                    <!-- rel="noopener noreferrer": melhora segurança ao abrir nova aba --> 
+ 
+                    <img src="https://th.bing.com/th/id/R.407deb2916103dc337c719a3b9b62668?rik=9lJtPZYDyOemHw&pid=ImgRaw&r=0" style="width: 30px;"
+                        alt="Logo do Instagram" /> 
+                    <!-- Tag <img>: exibe uma imagem --> 
+                    <!-- alt: texto alternativo para acessibilidade e caso a imagem não carregue --> 
+                </a> 
+            </div> 
+        </section> 
+    </main> 
+ 
+    <footer> 
+        <!-- Tag <footer>: representa o rodapé da página --> 
+ 
+<div class="container"> 
+<p>&copy; 2026 - batistaaline HTML</p> 
+</div> 
+</footer> 
+</body> 
+</html>
